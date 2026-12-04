@@ -1504,7 +1504,8 @@
         "vurguText": "var(--mx-site-primary, #2563eb)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-primary, #2563eb)",
-        "color": "var(--mx-site-primary-contrast, #ffffff)"
+        "color": "var(--mx-site-primary-contrast, #ffffff)",
+        "logoimg": ""
       },
       "data": [],
       "veri": {
@@ -1758,7 +1759,7 @@
       "name": "Değer Yörünge — merkez başlık çevresinde değerler",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -1902,7 +1903,7 @@
       "name": "Zaman Bölünmüş Çizgi — yapışkan giriş + noktalı dikey hat",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
@@ -2131,7 +2132,7 @@
       "name": "Yorum Çevir Kart — önde kişi, arkada yorum",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2904,7 +2905,7 @@
       "local": "body",
       "desing": {
         "img": "spor-havuz.webp",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Fit Havuz",
@@ -3091,6 +3092,17 @@
           "tr": "İletişim bilgisi henüz eklenmedi.",
           "en": "Contact details have not been added yet.",
           "ar": "لم تتم إضافة بيانات الاتصال بعد."
+        },
+        "stil": "ikon-serit",
+        "callText": {
+          "tr": "Hafta içi 08:00 – 18:00 · Cumartesi 09:00 – 14:00",
+          "en": "Weekdays 08:00 – 18:00 · Saturday 09:00 – 14:00",
+          "ar": "أيام الأسبوع 08:00 – 18:00 · السبت 09:00 – 14:00"
+        },
+        "waMessage": {
+          "tr": "Merhaba, Fit Havuz ile iletişime geçmek istiyorum.",
+          "en": "Hello, I would like to get in touch with Fit Havuz.",
+          "ar": "مرحبًا، أودّ التواصل مع Fit Havuz."
         }
       },
       "data": [],
@@ -3121,7 +3133,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-surface, #f6f7f9)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Havuzunuz için servis talebi bırakın; iki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "Leave a service request for your pool; we reply within two business days. No data is stored on this demo site.",
+          "ar": "اترك طلب خدمة لمسبحك؛ نردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420200104",
